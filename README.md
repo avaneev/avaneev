@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm a software developer with 30 years of experience, using mainly C++ across Windows, macOS, and Linux.
+
+My main occupation is working on [Voxengo Pro Audio Plugins](https://www.voxengo.com/)
+
+Don't hesitate to contact me via email.
+
 <!--
 **avaneev/avaneev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
