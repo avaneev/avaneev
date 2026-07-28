@@ -2,7 +2,7 @@
 
 I'm a software developer with 30 years of experience, using mainly C++ across Windows, macOS, and Linux.
 
-My main occupation is working on [Voxengo Pro Audio Plugins](https://www.voxengo.com/)
+My main occupation is working on [Voxengo Pro Audio Plugins](https://www.voxengo.com/?eref=gh)
 
 Don't hesitate to contact me via email.
 
